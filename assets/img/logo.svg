@@ -1,0 +1,19 @@
+<svg width="440" height="480" viewBox="0 0 440 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IRTAcademy logo">
+  <!-- Light blue arc / orbit ring -->
+  <path d="M300 70 C385 110 410 215 360 300 C330 350 280 372 222 372"
+        stroke="#7BA7E3" stroke-width="34" stroke-linecap="round" fill="none"/>
+  <!-- Stand -->
+  <rect x="206" y="362" width="28" height="50" rx="6" fill="#7BA7E3"/>
+  <rect x="150" y="430" width="140" height="26" rx="13" fill="#7BA7E3"/>
+  <path d="M180 412 H260 L246 432 H194 Z" fill="#7BA7E3"/>
+  <!-- Magnifier outer ring (dark navy) -->
+  <circle cx="208" cy="190" r="118" fill="#1E3A6E"/>
+  <!-- Handle -->
+  <rect x="70" y="300" width="120" height="40" rx="20" transform="rotate(45 130 320)" fill="#1E3A6E"/>
+  <!-- Inner globe disk -->
+  <circle cx="208" cy="190" r="78" fill="#FFFFFF"/>
+  <circle cx="208" cy="190" r="68" fill="#6FA0DF"/>
+  <!-- Continents (stylized) -->
+  <path d="M196 132 c18 4 30 16 22 30 c-6 10 -22 6 -28 18 c-5 10 8 18 2 28 c-6 10 -24 8 -34 -2 c-14 -14 -16 -42 -2 -60 c10 -14 24 -18 40 -14 Z" fill="#FFFFFF" opacity="0.92"/>
+  <path d="M236 176 c14 -2 24 8 22 22 c-2 14 -16 22 -10 36 c4 10 -6 18 -16 14 c-12 -5 -12 -22 -6 -34 c6 -12 2 -34 10 -38 Z" fill="#FFFFFF" opacity="0.92"/>
+</svg>
